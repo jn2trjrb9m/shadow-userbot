@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: shadow-userbot
+    runtime: python
+    plan: free
+    region: singapore
+    buildCommand: "true" # bot.py khud dependencies install karta hai (autoinstall)
+    startCommand: python bot.py
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.6
+      - key: PYTHONUNBUFFERED
+        value: "1"
