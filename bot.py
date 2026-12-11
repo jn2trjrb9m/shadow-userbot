@@ -36,8 +36,7 @@ BOT_TOKEN = "9215803324:AAEhdST7c6yEe2T6NOY4n0QYSsv1-Bim5m0"
 OWNER_IDS = "5206554804"
 
 # 3) `.s` loop ki saved lines (ek line me ek, jitni marzi)
-SAVED_REPLIES = (
-SAVED_REPLIES = replies = [
+SAVED_REPLIES = [
     "😂😂😂 Chal hat bakwaas band kar rndike, teri maa ki chut me laat maar dunga 🦶💦",
     "🤣 Apni aukaat gira raha hai bhosdike, teri behen ko chod ke aa raha hoon, tamasha dekh 🎪🍑",
     "😹 Lage raho kutte ke bachche, teri maa ko kutta chod raha hai aur tu maza dekh 🐕🍆",
